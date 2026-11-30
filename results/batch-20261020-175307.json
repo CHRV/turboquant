@@ -1,0 +1,161 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "batch": [
+  {
+   "spec": "nvfp4",
+   "engine": "triton",
+   "rows": 60,
+   "seq": 2524372,
+   "pool_tokens": 151462349,
+   "mem_used": 0.8741668802665212,
+   "us": 118.75200271606445,
+   "us_no_unrotate": 118.75200271606445,
+   "us_per_row": 1.979200045267741,
+   "gbps": 596.0226217761733,
+   "copy_gbps": 1458.7298083458961,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0,
+    "engine": "triton",
+    "hf": 0
+   }
+  },
+  {
+   "spec": "nvfp4",
+   "engine": "cutile",
+   "rows": 60,
+   "seq": 2524372,
+   "pool_tokens": 151462349,
+   "mem_used": 0.8741668802665212,
+   "us": 161.76000237464905,
+   "us_no_unrotate": 161.76000237464905,
+   "us_per_row": 2.696000039577484,
+   "gbps": 437.5548897190943,
+   "copy_gbps": 1458.7298083458961,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "engine": "cutile",
+    "nvu": 1,
+    "hf": 0
+   }
+  },
+  {
+   "spec": "nvfp4",
+   "engine": "triton",
+   "rows": 4096,
+   "seq": 36978,
+   "pool_tokens": 151462349,
+   "mem_used": 0.8956283658037233,
+   "us": 5034.976005554199,
+   "us_no_unrotate": 5034.976005554199,
+   "us_per_row": 1.2292421888560057,
+   "gbps": 959.6546642267781,
+   "copy_gbps": 1458.7298083458961,
+   "cfg": {
+    "splits": 1,
+    "block_n": 16,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0,
+    "engine": "triton",
+    "hf": 1
+   }
+  },
+  {
+   "spec": "nvfp4",
+   "engine": "cutile",
+   "rows": 4096,
+   "seq": 36978,
+   "pool_tokens": 151462349,
+   "mem_used": 0.8956283658037233,
+   "us": 7572.480201721191,
+   "us_no_unrotate": 7572.480201721191,
+   "us_per_row": 1.8487500492483377,
+   "gbps": 638.0786848279569,
+   "copy_gbps": 1458.7298083458961,
+   "cfg": {
+    "splits": 1,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "engine": "cutile",
+    "nvu": 1,
+    "hf": 1
+   }
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 173.00336456298828,
+ "exit_code": 0
+}

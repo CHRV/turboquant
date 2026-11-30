@@ -1,0 +1,679 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "perf": [
+  {
+   "spec": "bf16",
+   "rows": 4,
+   "ms": 0.02659199945628643,
+   "ms_no_unrotate": 0.02659199945628643,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 2048,
+   "gbps": 630.912166931239,
+   "vs_nvfp4": 1.0012033786220698
+  },
+  {
+   "spec": "fp8",
+   "rows": 4,
+   "ms": 0.020479999482631683,
+   "ms_no_unrotate": 0.020479999482631683,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 8,
+    "num_stages": 1,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 1024,
+   "gbps": 409.60001034736655,
+   "vs_nvfp4": 1.3000000181898945
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 4,
+   "ms": 0.026623999699950218,
+   "ms_no_unrotate": 0.026623999699950218,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 8,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 177.23077122814206,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 4,
+   "ms": 0.04608000069856644,
+   "ms_no_unrotate": 0.04608000069856644,
+   "cfg": {
+    "splits": 32,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 102.39999844763017,
+   "vs_nvfp4": 0.5777777625072497
+  },
+  {
+   "spec": "tq4",
+   "rows": 4,
+   "ms": 0.05119999870657921,
+   "ms_no_unrotate": 0.04403200000524521,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 8,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 520.0,
+   "gbps": 83.20000210180885,
+   "vs_nvfp4": 0.5200000072759577
+  },
+  {
+   "spec": "tq3.5",
+   "rows": 4,
+   "ms": 0.048128001391887665,
+   "ms_no_unrotate": 0.04028800129890442,
+   "cfg": {
+    "splits": 32,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 456.0,
+   "gbps": 77.61701903186979,
+   "vs_nvfp4": 0.5531914671286952
+  },
+  {
+   "spec": "tq3",
+   "rows": 4,
+   "ms": 0.04505600035190582,
+   "ms_no_unrotate": 0.03891199827194214,
+   "cfg": {
+    "splits": 32,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 392.0,
+   "gbps": 71.27272671605807,
+   "vs_nvfp4": 0.5909090796343633
+  },
+  {
+   "spec": "tq2",
+   "rows": 4,
+   "ms": 0.04095999896526337,
+   "ms_no_unrotate": 0.03471999987959862,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 8,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 264.0,
+   "gbps": 52.80000133384023,
+   "vs_nvfp4": 0.6500000090949473
+  },
+  {
+   "spec": "tqp3/tq4",
+   "rows": 4,
+   "ms": 0.06412799656391144,
+   "ms_no_unrotate": 0.05724800005555153,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 8,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 524.0,
+   "gbps": 66.93812733915503,
+   "vs_nvfp4": 0.4151696782452283
+  },
+  {
+   "spec": "bf16",
+   "rows": 16,
+   "ms": 0.053247999399900436,
+   "ms_no_unrotate": 0.053247999399900436,
+   "cfg": {
+    "splits": 16,
+    "block_n": 16,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 2048,
+   "gbps": 1260.3077065112325,
+   "vs_nvfp4": 1.070312546458564
+  },
+  {
+   "spec": "fp8",
+   "rows": 16,
+   "ms": 0.043007999658584595,
+   "ms_no_unrotate": 0.043007999658584595,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 1024,
+   "gbps": 780.1904823839529,
+   "vs_nvfp4": 1.3251488626292263
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 16,
+   "ms": 0.056992001831531525,
+   "ms_no_unrotate": 0.056992001831531525,
+   "cfg": {
+    "splits": 32,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 331.175733321189,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 16,
+   "ms": 0.07782399654388428,
+   "ms_no_unrotate": 0.07782399654388428,
+   "cfg": {
+    "splits": 32,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 242.5263265599179,
+   "vs_nvfp4": 0.7323191350034848
+  },
+  {
+   "spec": "tq4",
+   "rows": 16,
+   "ms": 0.0727040022611618,
+   "ms_no_unrotate": 0.06588800251483917,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 520.0,
+   "gbps": 234.3661898940928,
+   "vs_nvfp4": 0.7838908458823103
+  },
+  {
+   "spec": "tq3.5",
+   "rows": 16,
+   "ms": 0.07168000191450119,
+   "ms_no_unrotate": 0.06588800251483917,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 456.0,
+   "gbps": 208.45713728946097,
+   "vs_nvfp4": 0.7950892900297452
+  },
+  {
+   "spec": "tq3",
+   "rows": 16,
+   "ms": 0.07065600156784058,
+   "ms_no_unrotate": 0.06384000182151794,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 392.0,
+   "gbps": 181.7970974152391,
+   "vs_nvfp4": 0.8066123268638472
+  },
+  {
+   "spec": "tq2",
+   "rows": 16,
+   "ms": 0.06143999844789505,
+   "ms_no_unrotate": 0.0551999993622303,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 264.0,
+   "gbps": 140.80000355690726,
+   "vs_nvfp4": 0.9276042199100036
+  },
+  {
+   "spec": "tqp3/tq4",
+   "rows": 16,
+   "ms": 0.10275200009346008,
+   "ms_no_unrotate": 0.09567999839782715,
+   "cfg": {
+    "splits": 32,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 524.0,
+   "gbps": 167.10557443536183,
+   "vs_nvfp4": 0.5546558877656235
+  },
+  {
+   "spec": "bf16",
+   "rows": 32,
+   "ms": 0.09011200070381165,
+   "ms_no_unrotate": 0.09011200070381165,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 8,
+    "num_stages": 3,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 2048,
+   "gbps": 1489.4545338212952,
+   "vs_nvfp4": 0.9545454395124844
+  },
+  {
+   "spec": "fp8",
+   "rows": 32,
+   "ms": 0.06588800251483917,
+   "ms_no_unrotate": 0.06588800251483917,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 8,
+    "num_stages": 3,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 1024,
+   "gbps": 1018.5293443200964,
+   "vs_nvfp4": 1.3054880408280223
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 32,
+   "ms": 0.08601599931716919,
+   "ms_no_unrotate": 0.08601599931716919,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 438.85714634097354,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 32,
+   "ms": 0.11055999994277954,
+   "ms_no_unrotate": 0.11055999994277954,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 341.43212752837286,
+   "vs_nvfp4": 0.7780028885825513
+  },
+  {
+   "spec": "tq4",
+   "rows": 32,
+   "ms": 0.10547199845314026,
+   "ms_no_unrotate": 0.0965919978916645,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 520.0,
+   "gbps": 323.1068008552119,
+   "vs_nvfp4": 0.8155339860691546
+  },
+  {
+   "spec": "tq3.5",
+   "rows": 32,
+   "ms": 0.09980800002813339,
+   "ms_no_unrotate": 0.0907839983701706,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 456.0,
+   "gbps": 299.4190444811671,
+   "vs_nvfp4": 0.861814677109284
+  },
+  {
+   "spec": "tq3",
+   "rows": 32,
+   "ms": 0.09833600372076035,
+   "ms_no_unrotate": 0.0891840010881424,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 392.0,
+   "gbps": 261.24828168684667,
+   "vs_nvfp4": 0.8747152219183563
+  },
+  {
+   "spec": "tq2",
+   "rows": 32,
+   "ms": 0.08454400300979614,
+   "ms_no_unrotate": 0.07612799853086472,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 264.0,
+   "gbps": 204.64495864946528,
+   "vs_nvfp4": 1.0174110079363345
+  },
+  {
+   "spec": "tqp3/tq4",
+   "rows": 32,
+   "ms": 0.14486399292945862,
+   "ms_no_unrotate": 0.1361600011587143,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 524.0,
+   "gbps": 237.05589847107316,
+   "vs_nvfp4": 0.5937707333461021
+  },
+  {
+   "spec": "bf16",
+   "rows": 60,
+   "ms": 0.14950400590896606,
+   "ms_no_unrotate": 0.14950400590896606,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 8,
+    "num_stages": 3,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 2048,
+   "gbps": 1683.2876047029554,
+   "vs_nvfp4": 0.9381421032340733
+  },
+  {
+   "spec": "fp8",
+   "rows": 60,
+   "ms": 0.09625600278377533,
+   "ms_no_unrotate": 0.09625600278377533,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 0,
+    "unpack": 1
+   },
+   "bytes_per_token_layer": 1024,
+   "gbps": 1307.2340047472803,
+   "vs_nvfp4": 1.457114346005213
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 60,
+   "ms": 0.14025600254535675,
+   "ms_no_unrotate": 0.14025600254535675,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 504.64064792600334,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 60,
+   "ms": 0.16790400445461273,
+   "ms_no_unrotate": 0.16790400445461273,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 421.54372809573294,
+   "vs_nvfp4": 0.835334469841488
+  },
+  {
+   "spec": "tq4",
+   "rows": 60,
+   "ms": 0.16940799355506897,
+   "ms_no_unrotate": 0.15833599865436554,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 520.0,
+   "gbps": 377.1817294986673,
+   "vs_nvfp4": 0.8279184447088332
+  },
+  {
+   "spec": "tq3.5",
+   "rows": 60,
+   "ms": 0.15676799416542053,
+   "ms_no_unrotate": 0.14294399321079254,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 456.0,
+   "gbps": 357.42805984284047,
+   "vs_nvfp4": 0.8946724316531062
+  },
+  {
+   "spec": "tq3",
+   "rows": 60,
+   "ms": 0.15356799960136414,
+   "ms_no_unrotate": 0.14271999895572662,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 392.0,
+   "gbps": 313.6653477615015,
+   "vs_nvfp4": 0.9133152929610139
+  },
+  {
+   "spec": "tq2",
+   "rows": 60,
+   "ms": 0.12694400548934937,
+   "ms_no_unrotate": 0.11708799749612808,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 264.0,
+   "gbps": 255.5482622038561,
+   "vs_nvfp4": 1.1048651096575353
+  },
+  {
+   "spec": "tqp3/tq4",
+   "rows": 60,
+   "ms": 0.22899200022220612,
+   "ms_no_unrotate": 0.217056006193161,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 524.0,
+   "gbps": 281.1850192911498,
+   "vs_nvfp4": 0.612493023377485
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 196.6170060634613,
+ "exit_code": 0
+}

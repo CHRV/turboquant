@@ -1,0 +1,222 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "validate": [
+  {
+   "check": "lloyd-max 1 bit",
+   "ok": true,
+   "detail": "[0.7979]"
+  },
+  {
+   "check": "lloyd-max 2 bit",
+   "ok": true,
+   "detail": "[0.4528, 1.5104]"
+  },
+  {
+   "check": "lloyd-max 3 bit",
+   "ok": true,
+   "detail": "[0.2451, 0.756, 1.3439, 2.1519]"
+  },
+  {
+   "check": "lloyd-max 4 bit",
+   "ok": true,
+   "detail": "[0.1284, 0.388, 0.6568, 0.9423, 1.2562, 1.618, 2.069, 2.7326]"
+  },
+  {
+   "check": "R orthogonal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "R exact in bf16",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "pack/unpack round trip",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "quantize nvfp4: bytes equal",
+   "ok": true,
+   "detail": "data mismatch 0.00e+00, scale mismatch 0.00e+00"
+  },
+  {
+   "check": "quantize nvfp4h: bytes equal",
+   "ok": true,
+   "detail": "data mismatch 0.00e+00, scale mismatch 0.00e+00"
+  },
+  {
+   "check": "quantize tq1",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00"
+  },
+  {
+   "check": "quantize tq2",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00"
+  },
+  {
+   "check": "quantize tq3",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00"
+  },
+  {
+   "check": "quantize tq3.5",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00"
+  },
+  {
+   "check": "quantize tq3.5r",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 7.1e-04"
+  },
+  {
+   "check": "quantize tq4",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00"
+  },
+  {
+   "check": "quantize tq3r",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00"
+  },
+  {
+   "check": "quantize tqp3",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00, qjl mismatch 4.84e-04, rnorm rel 7.1e-04"
+  },
+  {
+   "check": "quantize tqp1",
+   "ok": true,
+   "detail": "plane mismatch 0.00e+00, scale rel 0.0e+00, qjl mismatch 5.30e-04, rnorm rel 8.5e-04"
+  },
+  {
+   "check": "decode bf16: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0019 vs bf16 truth 0.0019"
+  },
+  {
+   "check": "decode fp8: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0019 vs bf16 truth 0.1250"
+  },
+  {
+   "check": "decode nvfp4: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0019 vs bf16 truth 0.1358"
+  },
+  {
+   "check": "decode nvfp4h: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0020 vs bf16 truth 0.1192"
+  },
+  {
+   "check": "decode tq4: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0033 vs bf16 truth 0.1062"
+  },
+  {
+   "check": "decode tq3.5: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0030 vs bf16 truth 0.1669"
+  },
+  {
+   "check": "decode tq3: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0036 vs bf16 truth 0.2184"
+  },
+  {
+   "check": "decode tq2: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0044 vs bf16 truth 0.4656"
+  },
+  {
+   "check": "decode tqp3/tq4: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0034 vs bf16 truth 0.1119"
+  },
+  {
+   "check": "decode tq3r: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0037 vs bf16 truth 0.2021"
+  },
+  {
+   "check": "decode tqp2/tq3: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0038 vs bf16 truth 0.2124"
+  },
+  {
+   "check": "decode nvfp4/tq3: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0028 vs bf16 truth 0.2147"
+  },
+  {
+   "check": "decode tq4/nvfp4: kernel vs spec (default lut=0 unpack=1)",
+   "ok": true,
+   "detail": "rel err 0.0026 vs bf16 truth 0.1023"
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 26.518133401870728,
+ "exit_code": 0
+}

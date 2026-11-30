@@ -1,0 +1,287 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "real_cmp": [
+  {
+   "spec": "fp8",
+   "rows": 80,
+   "ms_per_step": 1.1559360027313232,
+   "ms_no_unrotate": 1.1559360027313232,
+   "cfg": {
+    "splits": 4,
+    "block_n": 16,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 0,
+    "unpack": 1,
+    "hf": 0
+   },
+   "pool_vs_fp8": 1.0,
+   "speed_vs_fp8": 1.0
+  },
+  {
+   "spec": "fp8",
+   "rows": 60,
+   "ms_per_step": 0.7905279994010925,
+   "ms_no_unrotate": 0.7905279994010925,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 0,
+    "unpack": 1,
+    "hf": 0
+   },
+   "pool_vs_fp8": 1.0,
+   "speed_vs_fp8": 1.0
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 80,
+   "ms_per_step": 0.9226720035076141,
+   "ms_no_unrotate": 0.9226720035076141,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "hf": 0,
+    "eo": 1,
+    "cvt": 2,
+    "scale": 0,
+    "pf": 1
+   },
+   "pool_vs_fp8": 1.7777777777777777,
+   "speed_vs_fp8": 1.2528135657491901
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 60,
+   "ms_per_step": 0.6399679780006409,
+   "ms_no_unrotate": 0.6399679780006409,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "hf": 0,
+    "eo": 1,
+    "cvt": 2,
+    "scale": 0,
+    "pf": 1
+   },
+   "pool_vs_fp8": 1.7777777777777777,
+   "speed_vs_fp8": 1.2352618046153254
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 80,
+   "ms_per_step": 1.285311996936798,
+   "ms_no_unrotate": 1.1301759481430054,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "hf": 0,
+    "eo": 1,
+    "cvt": 2,
+    "scale": 0,
+    "pf": 1
+   },
+   "pool_vs_fp8": 1.7777777777777777,
+   "speed_vs_fp8": 0.8993427319485009
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 60,
+   "ms_per_step": 0.952239990234375,
+   "ms_no_unrotate": 0.8243200182914734,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "hf": 0,
+    "eo": 1,
+    "cvt": 2,
+    "scale": 0,
+    "pf": 1
+   },
+   "pool_vs_fp8": 1.7777777777777777,
+   "speed_vs_fp8": 0.8301772741202769
+  },
+  {
+   "spec": "tq4",
+   "rows": 80,
+   "ms_per_step": 1.794335961341858,
+   "ms_no_unrotate": 1.6311999559402466,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 3,
+    "unpack": 0,
+    "hf": 0
+   },
+   "pool_vs_fp8": 1.9692307692307693,
+   "speed_vs_fp8": 0.6442138081359523
+  },
+  {
+   "spec": "tq4",
+   "rows": 60,
+   "ms_per_step": 1.3806400299072266,
+   "ms_no_unrotate": 1.2605119943618774,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 1,
+    "lut": 3,
+    "unpack": 0,
+    "hf": 0
+   },
+   "pool_vs_fp8": 1.9692307692307693,
+   "speed_vs_fp8": 0.5725808192409232
+  },
+  {
+   "spec": "tq3.5",
+   "rows": 80,
+   "ms_per_step": 1.9274399876594543,
+   "ms_no_unrotate": 1.7766720056533813,
+   "cfg": {
+    "splits": 2,
+    "block_n": 64,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 3,
+    "unpack": 0,
+    "hf": 0
+   },
+   "pool_vs_fp8": 2.245614035087719,
+   "speed_vs_fp8": 0.5997260667684962
+  },
+  {
+   "spec": "tq3.5",
+   "rows": 60,
+   "ms_per_step": 1.5298880338668823,
+   "ms_no_unrotate": 1.4120960235595703,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 3,
+    "unpack": 0,
+    "hf": 0
+   },
+   "pool_vs_fp8": 2.245614035087719,
+   "speed_vs_fp8": 0.5167227809495224
+  },
+  {
+   "spec": "tq3",
+   "rows": 80,
+   "ms_per_step": 1.9179359674453735,
+   "ms_no_unrotate": 1.7535679936408997,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 3,
+    "unpack": 0,
+    "hf": 0
+   },
+   "pool_vs_fp8": 2.6122448979591835,
+   "speed_vs_fp8": 0.6026979118969187
+  },
+  {
+   "spec": "tq3",
+   "rows": 60,
+   "ms_per_step": 1.5178560018539429,
+   "ms_no_unrotate": 1.4257919788360596,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 3,
+    "unpack": 0,
+    "hf": 0
+   },
+   "pool_vs_fp8": 2.6122448979591835,
+   "speed_vs_fp8": 0.5208188381740588
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 256.7952706813812,
+ "exit_code": 0
+}

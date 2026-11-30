@@ -1,0 +1,283 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "ablate": [
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 0,
+   "block_n": 16,
+   "us": 447.9359984397888,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 0,
+   "block_n": 32,
+   "us": 438.944011926651,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 0,
+   "block_n": 64,
+   "us": NaN,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 1,
+   "block_n": 16,
+   "us": 233.47200453281403,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 1,
+   "block_n": 32,
+   "us": 209.9200040102005,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 1,
+   "block_n": 64,
+   "us": 3635.0079774856567,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 2,
+   "block_n": 16,
+   "us": 117.66400188207626,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 2,
+   "block_n": 32,
+   "us": 118.1119978427887,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 0,
+   "lut": 2,
+   "block_n": 64,
+   "us": 138.11199367046356,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 16,
+   "us": 404.9279987812042,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 32,
+   "us": 582.0319950580597,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 64,
+   "us": NaN,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 1,
+   "block_n": 16,
+   "us": 440.095990896225,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 1,
+   "block_n": 32,
+   "us": 460.7039988040924,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 1,
+   "block_n": 64,
+   "us": 792.03200340271,
+   "ok": true
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 2,
+   "block_n": 16,
+   "us": 257.9360008239746,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 2,
+   "block_n": 32,
+   "us": 400.4479944705963,
+   "ok": false
+  },
+  {
+   "spec": "tq4",
+   "unpack": 1,
+   "lut": 2,
+   "block_n": 64,
+   "us": 402.78398990631104,
+   "ok": false
+  },
+  {
+   "spec": "nvfp4",
+   "unpack": 0,
+   "lut": 0,
+   "block_n": 16,
+   "us": 209.9200040102005,
+   "ok": false
+  },
+  {
+   "spec": "nvfp4",
+   "unpack": 0,
+   "lut": 0,
+   "block_n": 32,
+   "us": 139.26400244235992,
+   "ok": true
+  },
+  {
+   "spec": "nvfp4",
+   "unpack": 0,
+   "lut": 0,
+   "block_n": 64,
+   "us": 172.5119948387146,
+   "ok": true
+  },
+  {
+   "spec": "nvfp4",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 16,
+   "us": 359.4079911708832,
+   "ok": true
+  },
+  {
+   "spec": "nvfp4",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 32,
+   "us": 511.9680166244507,
+   "ok": true
+  },
+  {
+   "spec": "nvfp4",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 64,
+   "us": 559.1040253639221,
+   "ok": true
+  },
+  {
+   "spec": "fp8",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 16,
+   "us": 106.49599879980087,
+   "ok": true
+  },
+  {
+   "spec": "fp8",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 32,
+   "us": 112.64000087976456,
+   "ok": true
+  },
+  {
+   "spec": "fp8",
+   "unpack": 1,
+   "lut": 0,
+   "block_n": 64,
+   "us": 124.92799758911133,
+   "ok": true
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 24.327349185943604,
+ "exit_code": 0
+}

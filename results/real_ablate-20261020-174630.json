@@ -1,0 +1,315 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "real_ablate": [
+  {
+   "rows": 80,
+   "variant": "prod (exp2 E2M1, join)",
+   "ms_per_step": 1.7547520399093628,
+   "err_vs_ref": 6.642398511758074e-05,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0,
+    "hf": 0,
+    "direct": false
+   }
+  },
+  {
+   "rows": 80,
+   "variant": "+ fp32 bit-trick E2M1",
+   "ms_per_step": 1.1847679615020752,
+   "err_vs_ref": 6.642398511758074e-05,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0,
+    "hf": 0,
+    "direct": false
+   }
+  },
+  {
+   "rows": 80,
+   "variant": "+ tuned splits",
+   "ms_per_step": 1.2329280376434326,
+   "err_vs_ref": 0.00019306692411191761,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0,
+    "hf": 0,
+    "direct": false
+   }
+  },
+  {
+   "rows": 80,
+   "variant": "even/odd, fp32 bit trick",
+   "ms_per_step": 1.2093440294265747,
+   "err_vs_ref": 0.00019309729395899922,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 1,
+    "pf": 0
+   }
+  },
+  {
+   "rows": 80,
+   "variant": "even/odd, hw cvt f16",
+   "ms_per_step": 0.9943040013313293,
+   "err_vs_ref": 0.00012003078882116824,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 2,
+    "pf": 0
+   }
+  },
+  {
+   "rows": 80,
+   "variant": "even/odd, hw cvt f16 + prefetch",
+   "ms_per_step": 0.927839994430542,
+   "err_vs_ref": 0.00012003078882116824,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 2,
+    "pf": 1
+   }
+  },
+  {
+   "rows": 80,
+   "variant": "even/odd, fp32 bit trick + prefetch",
+   "ms_per_step": 1.1197919845581055,
+   "err_vs_ref": 0.00019309729395899922,
+   "cfg": {
+    "splits": 2,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 1,
+    "pf": 1
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "prod (exp2 E2M1, join)",
+   "ms_per_step": 1.4612640142440796,
+   "err_vs_ref": 2.3782247637882392e-07,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 0,
+    "hf": 0,
+    "direct": false
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "+ fp32 bit-trick E2M1",
+   "ms_per_step": 0.9434080123901367,
+   "err_vs_ref": 2.3782247637882392e-07,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0,
+    "hf": 0,
+    "direct": false
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "+ tuned splits",
+   "ms_per_step": 1.1785919666290283,
+   "err_vs_ref": 0.00011187871859874576,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 1,
+    "unpack": 0,
+    "hf": 0,
+    "direct": false
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "even/odd, fp32 bit trick",
+   "ms_per_step": 0.8049440085887909,
+   "err_vs_ref": 0.00011244778579566628,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 1,
+    "pf": 0
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "even/odd, hw cvt f16",
+   "ms_per_step": 0.6698240041732788,
+   "err_vs_ref": 0.00011999857088085264,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 2,
+    "pf": 0
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "even/odd, hw cvt f16 + prefetch",
+   "ms_per_step": 0.6392319798469543,
+   "err_vs_ref": 0.00011999857088085264,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 2,
+    "pf": 1
+   }
+  },
+  {
+   "rows": 60,
+   "variant": "even/odd, fp32 bit trick + prefetch",
+   "ms_per_step": 0.759088009595871,
+   "err_vs_ref": 0.00011244778579566628,
+   "cfg": {
+    "splits": 4,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 2,
+    "lut": 0,
+    "unpack": 1,
+    "eo": 1,
+    "hf": 0,
+    "scale": 0,
+    "cvt": 1,
+    "pf": 1
+   }
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 12.015923023223877,
+ "exit_code": 0
+}

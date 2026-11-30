@@ -1,0 +1,203 @@
+{
+ "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "torch": "2.9.0+cu130",
+ "triton": "3.5.0",
+ "perf": [
+  {
+   "spec": "nvfp4",
+   "rows": 4,
+   "ms": 0.022495999932289124,
+   "ms_no_unrotate": 0.022495999932289124,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 209.75248996277227,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 4,
+   "ms": 0.04233599826693535,
+   "ms_no_unrotate": 0.04233599826693535,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 8,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 111.4557868754744,
+   "vs_nvfp4": 0.5313681229493677
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 16,
+   "ms": 0.04710400104522705,
+   "ms_no_unrotate": 0.04710400104522705,
+   "cfg": {
+    "splits": 16,
+    "block_n": 64,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 400.6956432825678,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 16,
+   "ms": 0.06592000275850296,
+   "ms_no_unrotate": 0.06592000275850296,
+   "cfg": {
+    "splits": 8,
+    "block_n": 64,
+    "num_warps": 8,
+    "num_stages": 1,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 286.32231811558006,
+   "vs_nvfp4": 0.7145630927503435
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 32,
+   "ms": 0.06758400052785873,
+   "ms_no_unrotate": 0.06758400052785873,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 558.5454501829856,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 32,
+   "ms": 0.09112000092864037,
+   "ms_no_unrotate": 0.09112000092864037,
+   "cfg": {
+    "splits": 16,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 414.27497382887987,
+   "vs_nvfp4": 0.7417032466975764
+  },
+  {
+   "spec": "nvfp4",
+   "rows": 60,
+   "ms": 0.10124800354242325,
+   "ms_no_unrotate": 0.10124800354242325,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 699.0644508890827,
+   "vs_nvfp4": 1.0
+  },
+  {
+   "spec": "nvfp4h",
+   "rows": 60,
+   "ms": 0.12489599734544754,
+   "ms_no_unrotate": 0.12489599734544754,
+   "cfg": {
+    "splits": 8,
+    "block_n": 32,
+    "num_warps": 4,
+    "num_stages": 3,
+    "lut": 1,
+    "unpack": 0
+   },
+   "bytes_per_token_layer": 576.0,
+   "gbps": 566.7025485551311,
+   "vs_nvfp4": 0.8106585134380508
+  }
+ ],
+ "capacity": [
+  {
+   "spec": "bf16",
+   "bytes_per_token_layer": 2048,
+   "bits_per_value": 16.0,
+   "vs_nvfp4": 0.28125,
+   "tokens_if_nvfp4_is_2p09M": 587812.5
+  },
+  {
+   "spec": "fp8",
+   "bytes_per_token_layer": 1024,
+   "bits_per_value": 8.0,
+   "vs_nvfp4": 0.5625,
+   "tokens_if_nvfp4_is_2p09M": 1175625.0
+  },
+  {
+   "spec": "nvfp4",
+   "bytes_per_token_layer": 576.0,
+   "bits_per_value": 4.5,
+   "vs_nvfp4": 1.0,
+   "tokens_if_nvfp4_is_2p09M": 2090000.0
+  },
+  {
+   "spec": "tq4",
+   "bytes_per_token_layer": 520.0,
+   "bits_per_value": 4.062,
+   "vs_nvfp4": 1.1076923076923078,
+   "tokens_if_nvfp4_is_2p09M": 2315076.923076923
+  },
+  {
+   "spec": "tq3",
+   "bytes_per_token_layer": 392.0,
+   "bits_per_value": 3.062,
+   "vs_nvfp4": 1.469387755102041,
+   "tokens_if_nvfp4_is_2p09M": 3071020.4081632653
+  },
+  {
+   "spec": "tq2",
+   "bytes_per_token_layer": 264.0,
+   "bits_per_value": 2.062,
+   "vs_nvfp4": 2.1818181818181817,
+   "tokens_if_nvfp4_is_2p09M": 4560000.0
+  },
+  {
+   "spec": "tqp3/tq4",
+   "bytes_per_token_layer": 524.0,
+   "bits_per_value": 4.094,
+   "vs_nvfp4": 1.099236641221374,
+   "tokens_if_nvfp4_is_2p09M": 2297404.580152672
+  },
+  {
+   "spec": "tqp2/tq3",
+   "bytes_per_token_layer": 396.0,
+   "bits_per_value": 3.094,
+   "vs_nvfp4": 1.4545454545454546,
+   "tokens_if_nvfp4_is_2p09M": 3040000.0
+  }
+ ],
+ "seconds": 34.73344397544861,
+ "exit_code": 0
+}
